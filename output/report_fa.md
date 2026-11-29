@@ -1,24 +1,38 @@
 # ⚽ گزارش تحلیل و پیش‌بینی فوتبال
-**شنبه 7 آذر 1405** (2026-11-28)
+**یکشنبه 8 آذر 1405** (2026-11-29)
 
-📊 446 گزینه تحلیل‌شده روی بازی‌های تحت پوشش مدل | 4653 تیپ جمع‌آوری‌شده از منابع خارجی (225 تیپ با بازی‌های مدل تطبیق داده شد)
+📊 173 گزینه تحلیل‌شده روی بازی‌های تحت پوشش مدل | 2662 تیپ جمع‌آوری‌شده از منابع خارجی (149 تیپ با بازی‌های مدل تطبیق داده شد)
 
-🔎 منابع امروز: سایت‌های پیش‌بینی (4653)
+🔎 منابع امروز: سایت‌های پیش‌بینی (2662)
 
 ## 🎯 پیشنهادهای برگزیده روز (با دلیل)
 
-**1. Philadelphia Union — New England Revolution**  (MLS آمریکا، 01:00)
-   🎯 **برد میزبان** | احتمال: **52٪**
-   ◂ فرم Philadelphia Union: 1 برد و 1 مساوی در ۵ بازی اخیر
-   ◂ برتری xG مدل: 1.87 در برابر 1.24
-   ◂ قدرت حمله Philadelphia Union حدود +20٪ نسبت به میانگین لیگ
-   ◂ اجماع 4 منبع مستقل: goalvertex، statarea، tipsgg، vitibet
+**1. Deportivo — Barcelona**  (لالیگا اسپانیا، 18:45)
+   🎯 **برد مهمان** | احتمال: **73٪**
+   ◂ فرم Barcelona: 4 برد و 0 مساوی در ۵ بازی اخیر
+   ◂ برتری xG مدل: 2.85 در برابر 1.09
+   ◂ قدرت حمله Barcelona حدود +116٪ نسبت به میانگین لیگ
+   ◂ اجماع 5 منبع مستقل: betmines، goalvertex، statarea، vitibet
 
-**2. Lokomotiv Moscow — Dynamo Makhachkala**  (لیگ برتر روسیه، 20:15)
+**2. Boca Juniors — Gimnasia La Plata**  (لیگ حرفه‌ای آرژانتین، 03:00)
+   🎯 **برد میزبان** | احتمال: **60٪**
+   ◂ فرم Boca Juniors: 5 برد و 0 مساوی در ۵ بازی اخیر
+   ◂ برتری xG مدل: 1.63 در برابر 0.66
+   ◂ قدرت حمله Boca Juniors حدود +32٪ نسبت به میانگین لیگ
+   ◂ اجماع 3 منبع مستقل: goalvertex، tipsgg، windrawwin
+
+**3. Mirassol — Athletico-PR**  (سری آ برزیل، 01:00)
+   🎯 **بالای ۱.۵ گل** | احتمال: **77٪**
+   ◂ مجموع xG مدل 2.8 — بالاتر از خط 1.5
+   ◂ میانگین گلِ بازی‌های اخیر دو تیم: 1.6 و 3.4
+
+**4. Lokomotiv Moscow — Dynamo Makhachkala**  (لیگ برتر روسیه، 20:15)
    🎯 **زیر ۳.۵ گل** | احتمال: **75٪**
    ◂ مجموع xG مدل فقط 2.5 — پایین‌تر از خط 3.5
    ◂ بازی‌های اخیر دو تیم کم‌گل بوده (میانگین 2.4 و 2.2)
    ◂ در 5 رودرروی اخیر فقط 1 بازی بالای ۲.۵ گل بوده
+
+**🎲 دوبل برتر:** Mirassol — Athletico-PR (بالای ۱.۵ گل) + Lokomotiv Moscow — Dynamo Makhachkala (زیر ۳.۵ گل) | ضریب ترکیبی: **~1.74** | احتمال: 57٪
 
 _فقط گزینه‌های چندمنبعی یا با اطمینان بالای مدل؛ حداکثر یک پیک از هر بازی._
 
@@ -28,21 +42,21 @@ _فقط گزینه‌های چندمنبعی یا با اطمینان بالای
 
 ## 🤝 بیشترین اجماع تیپسترها
 
-1. Vitória de Guimaraes — Estrela: **برد میزبان** (6 منبع: goalvertex، predictz، statarea، tipsgg) | احتمال مدل: 42٪
-2. Philadelphia Union — New England Revolution: **برد میزبان** (4 منبع: goalvertex، statarea، tipsgg، vitibet) | احتمال مدل: 52٪
-3. Patro Eisden — KAA Gent II: **برد میزبان** (3 منبع: goalvertex، tipsgg، vitibet) | احتمال مدل: 45٪
-4. UD Logrones — Barakaldo CF: **برد میزبان** (3 منبع: goalvertex، statarea، tipsgg) | احتمال مدل: 43٪
-5. CD Lugo — UD Ourense: **برد میزبان** (3 منبع: goalvertex، statarea، tipsgg) | احتمال مدل: 43٪
-6. Real Union — Arenas de Getxo: **برد میزبان** (3 منبع: goalvertex، statarea، tipsgg) | احتمال مدل: 43٪
+1. FC Porto — Sporting CP: **برد میزبان** (6 منبع: goalvertex، predictz، statarea، tipsgg) | احتمال مدل: 41٪
+2. Deportivo — Barcelona: **برد مهمان** (5 منبع: betmines، goalvertex، statarea، vitibet) | احتمال مدل: 73٪
+3. Corinthians — Grêmio: **برد میزبان** (5 منبع: goalvertex، statarea، tipsgg، vitibet) | احتمال مدل: 50٪
+4. Internacional — Red Bull Bragantino: **برد میزبان** (4 منبع: goalvertex، predictz، tipsgg، vitibet) | احتمال مدل: 46٪
+5. Krylia Sovetov — Dynamo Moscow: **برد مهمان** (4 منبع: goalvertex، statarea، vitibet، windrawwin) | احتمال مدل: 46٪
+6. Boca Juniors — Gimnasia La Plata: **برد میزبان** (3 منبع: goalvertex، tipsgg، windrawwin) | احتمال مدل: 60٪
 
 ## 📡 تیپ‌های خارج از پوشش مدل (فقط اجماع منابع)
 
-- Real Madrid — Alaves: **برد میزبان** (6 منبع | احتمال اعلامی منابع: 84٪)
-- Boreham Wood — Gateshead: **برد میزبان** (6 منبع | احتمال اعلامی منابع: 82٪)
-- Paris Saint Germain — Lorient: **برد میزبان** (6 منبع | احتمال اعلامی منابع: 76٪)
-- Salford City — Gillingham: **برد میزبان** (6 منبع | احتمال اعلامی منابع: 70٪)
-- Arouca — Rio Ave: **برد میزبان** (6 منبع | احتمال اعلامی منابع: 68٪)
-- Leeds — Coventry: **برد میزبان** (6 منبع | احتمال اعلامی منابع: 68٪)
+- Almeria — Sporting Gijon: **برد میزبان** (6 منبع | احتمال اعلامی منابع: 73٪)
+- Slavia Praha — Baník Ostrava: **برد میزبان** (5 منبع | احتمال اعلامی منابع: 68٪)
+- Septemvri Sofia — Levski Sofia: **برد مهمان** (5 منبع | احتمال اعلامی منابع: 68٪)
+- Brighton — Newcastle: **برد میزبان** (5 منبع | احتمال اعلامی منابع: 68٪)
+- Gil Vicente — Estoril: **برد میزبان** (5 منبع | احتمال اعلامی منابع: 68٪)
+- Coritiba — Flamengo: **برد مهمان** (5 منبع | احتمال اعلامی منابع: 62٪)
 
 ---
 ### 📏 شفافیت عملکرد (بک‌تست واقعی، بدون گلچین)
