@@ -1,27 +1,18 @@
 # ⚽ گزارش تحلیل و پیش‌بینی فوتبال
-**شنبه 28 آذر 1405** (2026-12-19)
+**یکشنبه 29 آذر 1405** (2026-12-20)
 
-📊 390 گزینه تحلیل‌شده روی بازی‌های تحت پوشش مدل | 2150 تیپ جمع‌آوری‌شده از منابع خارجی (160 تیپ با بازی‌های مدل تطبیق داده شد)
+📊 201 گزینه تحلیل‌شده روی بازی‌های تحت پوشش مدل | 1479 تیپ جمع‌آوری‌شده از منابع خارجی (119 تیپ با بازی‌های مدل تطبیق داده شد)
 
-🔎 منابع امروز: سایت‌های پیش‌بینی (2150)
+🔎 منابع امروز: سایت‌های پیش‌بینی (1479)
 
 ## 🎯 پیشنهادهای برگزیده روز (با دلیل)
 
-**1. Niki Volos — Kallithea**  (سوپرلیگ یونان، 16:30)
-   🎯 **میزبان نمی‌بازد** | احتمال: **72٪**
-   ◂ برتری xG مدل: 1.54 در برابر 1.22
-   ◂ اجماع 2 منبع مستقل: betmines، zulubet
-
-**2. Blackburn Rovers U18 — Stoke City U18**  (لیگ برتر انگلیس، 14:30)
-   🎯 **بالای ۲.۵ گل** | احتمال: **54٪**
-   ◂ مجموع xG مدل 2.8 — بالاتر از خط 2.5
-   ◂ اجماع 2 منبع مستقل: betmines، goalvertex
-
-**3. Arouca — Casa Pia**  (لیگ پرتغال، 00:00)
-   🎯 **برد میزبان** | احتمال: **53٪**
-   ◂ فرم Arouca: 1 برد و 2 مساوی در ۵ بازی اخیر
-   ◂ برتری xG مدل: 1.48 در برابر 0.85
-   ◂ اجماع 2 منبع مستقل: statarea، vitibet
+**1. Deportivo — Real Madrid**  (لالیگا اسپانیا، 23:30)
+   🎯 **برد مهمان** | احتمال: **66٪**
+   ◂ فرم Real Madrid: 3 برد و 1 مساوی در ۵ بازی اخیر
+   ◂ برتری xG مدل: 2.16 در برابر 0.89
+   ◂ قدرت حمله Real Madrid حدود +58٪ نسبت به میانگین لیگ
+   ◂ اجماع 5 منبع مستقل: betmines، goalvertex، statarea، vitibet
 
 _فقط گزینه‌های چندمنبعی یا با اطمینان بالای مدل؛ حداکثر یک پیک از هر بازی._
 
@@ -31,21 +22,21 @@ _فقط گزینه‌های چندمنبعی یا با اطمینان بالای
 
 ## 🤝 بیشترین اجماع تیپسترها
 
-1. Istanbul Basaksehir — Erzurum BB: **برد میزبان** (4 منبع: goalvertex، statarea، vitibet، zulubet) | احتمال مدل: 41٪
-2. Villarreal B — Sant Andreu: **برد میزبان** (3 منبع: goalvertex، statarea، vitibet) | احتمال مدل: 41٪
-3. Niki Volos — Kallithea: **شانس دوبل 1X (میزبان نمی‌بازد)** (2 منبع: betmines، zulubet) | احتمال مدل: 72٪
-4. Blackburn Rovers U18 — Stoke City U18: **بالای ۲.۵ گل** (2 منبع: betmines، goalvertex) | احتمال مدل: 54٪
-5. Arouca — Casa Pia: **برد میزبان** (2 منبع: statarea، vitibet) | احتمال مدل: 53٪
-6. FC Köln (W) — Stuttgart (W): **برد میزبان** (2 منبع: goalvertex، vitibet) | احتمال مدل: 46٪
+1. Deportivo — Real Madrid: **برد مهمان** (5 منبع: betmines، goalvertex، statarea، vitibet) | احتمال مدل: 66٪
+2. Santa Clara — Vitória de Guimaraes: **برد میزبان** (3 منبع: statarea، vitibet، windrawwin) | احتمال مدل: 51٪
+3. Torreense — CD Feirense: **برد میزبان** (3 منبع: goalvertex، statarea، vitibet) | احتمال مدل: 41٪
+4. Mainz (W) — Bayer Leverkusen (W): **برد مهمان** (3 منبع: betmines، goalvertex، vitibet) | احتمال مدل: 31٪
+5. Lierse SK — Genk U23: **برد میزبان** (2 منبع: vitibet، windrawwin) | احتمال مدل: 45٪
+6. Tenerife B — Antoniano: **برد میزبان** (2 منبع: goalvertex، statarea) | احتمال مدل: 44٪
 
 ## 📡 تیپ‌های خارج از پوشش مدل (فقط اجماع منابع)
 
-- City Club — Dhaka Wanderers: **برد میزبان** (4 منبع | احتمال اعلامی منابع: 76٪)
-- Bayer Leverkusen — Eintracht Frankfurt: **برد میزبان** (4 منبع | احتمال اعلامی منابع: 68٪)
-- Manchester City — Hull City: **برد میزبان** (4 منبع | احتمال اعلامی منابع: 68٪)
-- Vancouver Whitecaps — New England Revolution: **برد میزبان** (4 منبع | احتمال اعلامی منابع: 68٪)
-- Middlesbrough — Portsmouth: **برد میزبان** (4 منبع | احتمال اعلامی منابع: 68٪)
-- Somaspor — Kastamonuspor: **برد میزبان** (4 منبع | احتمال اعلامی منابع: 61٪)
+- Brighton — Ipswich: **برد میزبان** (5 منبع | احتمال اعلامی منابع: 74٪)
+- Rayo Vallecano — Malaga: **برد میزبان** (5 منبع | احتمال اعلامی منابع: 67٪)
+- Buriram United — Lamphun Warrior: **برد میزبان** (5 منبع | احتمال اعلامی منابع: 59٪)
+- Manchester City W — Everton W: **برد میزبان** (4 منبع | احتمال اعلامی منابع: 78٪)
+- Palermo — Virtus Entella: **برد میزبان** (4 منبع | احتمال اعلامی منابع: 77٪)
+- Beşiktaş — Rizespor: **برد میزبان** (4 منبع | احتمال اعلامی منابع: 74٪)
 
 ---
 ### 📏 شفافیت عملکرد (بک‌تست واقعی، بدون گلچین)
